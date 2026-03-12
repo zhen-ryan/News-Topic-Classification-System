@@ -2,7 +2,7 @@
 
 A complete NLP pipeline for 4-category news classification, built as a course project. Covers everything from exploratory data analysis to a live Streamlit demo app.
 
-**Test Accuracy: 91.8% · 120K training samples · No deep learning frameworks required**
+**Test Accuracy: 91.81% · 120K training samples · No deep learning frameworks required**
 
 ---
 
