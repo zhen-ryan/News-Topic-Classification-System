@@ -2,7 +2,7 @@
 
 A complete NLP pipeline for 4-category news classification, built as a course project. Covers everything from exploratory data analysis to a live Streamlit demo app.
 
-**Test Accuracy: 91.5% · 120K training samples · No deep learning frameworks required**
+**Test Accuracy: 91.8% · 120K training samples · No deep learning frameworks required**
 
 ---
 
@@ -21,7 +21,7 @@ A complete NLP pipeline for 4-category news classification, built as a course pr
 
 ## Project Overview
 
-This project implements a full NLP classification pipeline on the [AG News](http://groups.di.unipi.it/~gulli/AG_corpus_of_news_articles.html) dataset. The goal is to automatically classify news articles into one of four categories: **World**, **Sports**, **Business**, and **Sci/Tech**.
+This project implements a full NLP classification pipeline on the [AG News](https://www.kaggle.com/datasets/amananandrai/ag-news-classification-dataset) dataset. The goal is to automatically classify news articles into one of four categories: **World**, **Sports**, **Business**, and **Sci/Tech**.
 
 The project is structured as a step-by-step pipeline:
 
@@ -57,14 +57,12 @@ Class Index, Title, Description
 3, "Wall St. Bears Claw Back Into the Black (Reuters)", "Reuters - Short-sellers..."
 ```
 
-> **Note:** The data files are not included in this repository due to size. Download them from [Kaggle](https://www.kaggle.com/datasets/amananandrai/ag-news-classification-dataset) and place `train.csv` and `test.csv` in the project root.
-
 ---
 
 ## Project Structure
 
 ```
-ag-news-classifier/
+News-Topic-Classifier-System/
 ├── train.csv                     # Training data (download separately)
 ├── test.csv                      # Test data (download separately)
 │
@@ -132,11 +130,9 @@ An interactive Streamlit web app. Paste any English news text and get an instant
 
 | Model | Accuracy | Weighted F1 | Train Time |
 |-------|----------|-------------|------------|
-| Naive Bayes (TF-IDF) | ~89.4% | ~89.4% | ~5s |
-| MLP Classifier (TF-IDF) | ~90.8% | ~90.8% | ~120s |
-| **SGD Classifier (TF-IDF + Trigrams)** | **~91.5%** | **~91.5%** | **~15s** |
-
-The SGD model achieves the best accuracy while remaining very fast to train — a key advantage of linear models with rich n-gram features over neural approaches for this task.
+| Naive Bayes (TF-IDF) | ~90.37% | ~90.34% | ~18.9s |
+| MLP Classifier (TF-IDF) | ~91.81% | ~91.80% | ~1022.6s |
+| SGD Classifier (TF-IDF + Trigrams) | ~91.42% | ~91.40% | ~31.7s |
 
 ---
 
@@ -145,8 +141,8 @@ The SGD model achieves the best accuracy while remaining very fast to train — 
 **1. Clone the repo**
 
 ```bash
-git clone https://github.com/zhen-ryan/ag-news-classifier.git
-cd ag-news-classifier
+git clone https://github.com/zhen-ryan/News-Topic-Classifier-System.git
+cd News-Topic-Classifier-System
 ```
 
 **2. Install dependencies**
@@ -155,7 +151,7 @@ cd ag-news-classifier
 pip install -r requirements.txt
 ```
 
-**3. Download the data**
+**3. Download the data（if not available）**
 
 Download `train.csv` and `test.csv` from [Kaggle](https://www.kaggle.com/datasets/amananandrai/ag-news-classification-dataset) and place them in the project root.
 
