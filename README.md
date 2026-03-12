@@ -35,7 +35,7 @@ The project is structured as a step-by-step pipeline:
 
 ## Dataset
 
-The [AG News Corpus](http://groups.di.unipi.it/~gulli/AG_corpus_of_news_articles.html) is a widely-used benchmark for text classification.
+The [AG News Classification Dataset]is a widely-used benchmark for text classification.
 
 | Split | Samples | Per Class |
 |-------|---------|-----------|
